@@ -1,0 +1,8 @@
+name: required
+on:
+  workflow_call:
+jobs:
+  req:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo REQUIRED-WORKFLOW-RAN
