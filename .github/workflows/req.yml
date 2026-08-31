@@ -1,6 +1,6 @@
 name: required
 on:
-  workflow_call:
+  pull_request:
 jobs:
   req:
     runs-on: ubuntu-latest
